@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>#SmartAkshayaTritiya — My Trick to Convince Dad 💎</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+  :root{--coral:#E8907A;--coral-dark:#D4725A;--rose:#F5C0B0;--gold:#D4A853;--gold-l:#F0D48A;--blush:#FDE8E0;--cream:#FFF8F3;--dark:#2A1A14;--gray:#8A6E60;--white:#FFFAF5;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden;}
+
+  .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;position:relative;overflow:hidden;
+    background:linear-gradient(160deg,var(--coral) 0%,var(--rose) 40%,var(--blush) 70%,var(--cream) 100%);}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(212,168,83,0.1),transparent 40%);}
+
+  .hero-brand{position:relative;z-index:2;font-size:.65rem;font-weight:700;letter-spacing:3px;color:rgba(255,255,255,0.8);margin-bottom:1rem;animation:fadeIn .8s ease .3s both;}
+  .hero h1{position:relative;z-index:2;font-family:'Fraunces',serif;font-size:clamp(1.8rem,5vw,3rem);font-weight:700;line-height:1.1;color:var(--dark);margin-bottom:.5rem;animation:slideUp .8s ease .5s both;}
+  .hero h1 .gold{color:var(--gold);}
+  .hero-sub{position:relative;z-index:2;font-size:.82rem;color:var(--gray);max-width:380px;line-height:1.6;margin:0 auto 1.5rem;animation:slideUp .8s ease .7s both;}
+
+  /* SVG Jewellery */
+  .jewel-container{position:relative;z-index:2;display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;animation:slideUp .8s ease .8s both;}
+
+  .hero-hashtag{position:relative;z-index:2;background:var(--gold);color:white;padding:.4rem 1.1rem;border-radius:50px;font-size:.7rem;font-weight:700;animation:fadeIn .8s ease 1s both;}
+  .scroll-cue{position:relative;z-index:2;color:var(--gray);font-size:.62rem;letter-spacing:1px;margin-top:1.2rem;animation:fadeIn .8s ease 1.2s both,bounce 2s ease-in-out infinite 2.5s;}
+  .scroll-cue span{display:block;margin-top:.3rem;font-size:1.2rem;}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+  .section{position:relative;z-index:1;padding:4rem 1.5rem;}
+  .section-inner{max-width:700px;margin:0 auto;}
+
+  /* The Trick */
+  .trick-section{background:white;}
+  .trick-card{background:var(--blush);border-radius:24px;padding:2.5rem 2rem;border:1px solid rgba(232,144,122,0.15);position:relative;overflow:hidden;}
+  .trick-card::before{content:'💎';position:absolute;top:-5px;right:10px;font-size:7rem;opacity:.04;}
+  .trick-label{font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--coral-dark);margin-bottom:.8rem;}
+  .trick-card h2{font-family:'Fraunces',serif;font-size:1.35rem;color:var(--dark);margin-bottom:1.2rem;line-height:1.3;}
+  .trick-body{font-size:.84rem;line-height:1.85;color:var(--gray);}
+  .trick-body p{margin-bottom:1rem;}
+  .trick-body .hl{font-weight:700;color:var(--dark);}
+  .trick-body .gold{color:var(--gold);font-weight:700;}
+  .trick-body .coral{color:var(--coral-dark);font-weight:700;}
+
+  /* The 5-step plan */
+  .plan-section{background:var(--cream);}
+  .plan-section h2{font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2rem);text-align:center;color:var(--dark);margin-bottom:.3rem;}
+  .plan-sub{text-align:center;color:var(--gray);font-size:.8rem;margin-bottom:2rem;}
+  .plan-list{display:flex;flex-direction:column;gap:.8rem;}
+  .plan-step{display:flex;gap:1rem;background:white;border:1px solid rgba(0,0,0,0.04);border-radius:14px;padding:1.1rem 1.2rem;transition:transform .3s ease;}
+  .plan-step:hover{transform:translateX(4px);}
+  .step-num{width:32px;height:32px;border-radius:50%;background:var(--coral);color:white;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800;flex-shrink:0;}
+  .plan-step h3{font-size:.82rem;font-weight:700;color:var(--dark);margin-bottom:.15rem;}
+  .plan-step p{font-size:.68rem;color:var(--gray);line-height:1.5;}
+
+  /* Dad dialogue */
+  .dialogue-section{background:white;}
+  .dialogue-section h2{font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2rem);text-align:center;color:var(--dark);margin-bottom:2rem;}
+  .chat{display:flex;flex-direction:column;gap:.8rem;max-width:500px;margin:0 auto;}
+  .msg{max-width:85%;padding:.8rem 1rem;border-radius:14px;font-size:.78rem;line-height:1.5;}
+  .msg.me{align-self:flex-end;background:var(--coral);color:white;border-bottom-right-radius:4px;}
+  .msg.dad{align-self:flex-start;background:var(--blush);color:var(--dark);border-bottom-left-radius:4px;}
+  .msg-label{font-size:.55rem;font-weight:700;margin-bottom:.2rem;opacity:.7;}
+
+  /* Why Akshaya Tritiya */
+  .why-section{background:var(--cream);}
+  .why-section h2{font-family:'Fraunces',serif;font-size:clamp(1.5rem,4vw,2rem);text-align:center;color:var(--dark);margin-bottom:2rem;}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .why-card{background:white;border-radius:14px;padding:1.2rem;border:1px solid rgba(0,0,0,0.04);transition:transform .3s ease,border-color .3s ease;}
+  .why-card:hover{transform:translateY(-4px);border-color:var(--coral);}
+  .why-emoji{font-size:1.3rem;margin-bottom:.4rem;display:block;}
+  .why-card h3{font-size:.78rem;font-weight:700;color:var(--dark);margin-bottom:.2rem;}
+  .why-card p{font-size:.68rem;color:var(--gray);line-height:1.5;}
+
+  .cta{background:linear-gradient(160deg,var(--dark),#3A2A1E 50%,rgba(212,168,83,0.15));text-align:center;padding:4rem 2rem;position:relative;}
+  .cta-emoji{font-size:2.5rem;margin-bottom:1rem;}
+  .cta h2{font-family:'Fraunces',serif;font-size:clamp(1.3rem,4vw,1.7rem);color:var(--white);margin-bottom:.6rem;}
+  .cta p{color:var(--rose);max-width:400px;margin:0 auto 1.5rem;line-height:1.7;font-size:.8rem;opacity:.7;}
+  .cta-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;}
+  .ctag{background:rgba(212,168,83,0.12);border:1px solid rgba(212,168,83,0.2);color:var(--gold-l);padding:.4rem 1rem;border-radius:50px;font-size:.68rem;font-weight:600;transition:all .3s ease;}
+  .ctag:hover{background:rgba(212,168,83,0.2);color:var(--white);}
+  .footer{background:var(--dark);text-align:center;padding:1.2rem;font-size:.55rem;color:rgba(212,168,83,0.2);}
+  .reveal{opacity:0;transform:translateY(25px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.visible{opacity:1;transform:translateY(0);}
+  @media(max-width:500px){.section{padding:3rem 1.2rem;}.why-grid{grid-template-columns:1fr 1fr;gap:.7rem;}.jewel-container{gap:1rem;}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-brand">RELIANCE JEWELS</div>
+  <h1>How I'd Convince<br>Dad for <span class="gold">Gold</span></h1>
+  <p class="hero-sub">Akshaya Tritiya is here — and I have a foolproof plan to get Dad to walk into Reliance Jewels. Here's my trick.</p>
+
+  <!-- SVG Pendant + Gold Coin -->
+  <div class="jewel-container">
+    <!-- Pendant -->
+    <svg width="80" height="100" viewBox="0 0 80 100" fill="none">
+      <!-- Chain -->
+      <path d="M25 0 Q30 10 35 15 Q38 18 40 20" stroke="var(--rose)" stroke-width="1" fill="none"/>
+      <path d="M55 0 Q50 10 45 15 Q42 18 40 20" stroke="var(--rose)" stroke-width="1" fill="none"/>
+      <!-- Pendant body -->
+      <path d="M28 25 Q25 35 30 50 Q35 60 40 62 Q45 60 50 50 Q55 35 52 25 Q48 18 40 18 Q32 18 28 25Z" fill="var(--rose)" stroke="var(--gold)" stroke-width="1"/>
+      <!-- Heart cutout -->
+      <path d="M35 32 Q35 28 38 28 Q40 28 40 31 Q40 28 42 28 Q45 28 45 32 Q45 38 40 42 Q35 38 35 32Z" fill="white" opacity=".8"/>
+      <!-- Diamonds -->
+      <circle cx="40" cy="50" r="3" fill="white" stroke="var(--gold)" stroke-width=".5"/>
+      <circle cx="40" cy="50" r="1.5" fill="var(--gold-l)" opacity=".5"/>
+      <circle cx="36" cy="45" r="1.5" fill="white" opacity=".7"/>
+      <circle cx="44" cy="45" r="1.5" fill="white" opacity=".7"/>
+      <!-- Sparkles -->
+      <text x="55" y="30" fill="var(--gold)" font-size="6" opacity=".4">✦</text>
+      <text x="22" y="45" fill="var(--gold)" font-size="5" opacity=".3">✧</text>
+    </svg>
+    <!-- Gold coin -->
+    <svg width="70" height="80" viewBox="0 0 70 80" fill="none">
+      <ellipse cx="35" cy="42" rx="28" ry="30" fill="var(--gold)"/>
+      <ellipse cx="35" cy="42" rx="24" ry="26" fill="var(--gold-l)"/>
+      <ellipse cx="35" cy="42" rx="20" ry="22" fill="var(--gold)" opacity=".4"/>
+      <!-- Pattern -->
+      <circle cx="35" cy="42" r="15" fill="none" stroke="var(--gold)" stroke-width=".5" opacity=".3"/>
+      <!-- Filigree -->
+      <path d="M25 35 Q30 30 35 35 Q40 30 45 35" stroke="var(--gold)" stroke-width=".8" fill="none" opacity=".4"/>
+      <path d="M25 50 Q30 55 35 50 Q40 55 45 50" stroke="var(--gold)" stroke-width=".8" fill="none" opacity=".4"/>
+      <text x="35" y="45" text-anchor="middle" fill="var(--gold)" font-size="4" font-weight="bold" opacity=".5">24K</text>
+      <!-- Sparkle -->
+      <text x="58" y="22" fill="var(--gold)" font-size="7" opacity=".4">✦</text>
+    </svg>
+  </div>
+
+  <div class="hero-hashtag">#SmartAkshayaTritiya</div>
+  <div class="scroll-cue">Read my masterplan<span>↓</span></div>
+</section>
+
+<!-- The Trick -->
+<section class="section trick-section">
+  <div class="section-inner">
+    <div class="trick-card reveal">
+      <div class="trick-label">My Trick to Convince Dad</div>
+      <h2>The "ROI Presentation" — because Indian dads don't understand emotions, but they understand returns on investment.</h2>
+      <div class="trick-body">
+        <p>My dad is an <span class="hl">engineer</span>. Emotional appeals don't work on him. "Papa, gold is beautiful" gets you a lecture on mutual funds. "Papa, it's tradition" gets you a "tradition doesn't beat 12% CAGR."</p>
+        <p>So here's my trick: I'd open <span class="gold">a Google Sheet</span> — Dad's love language — and show him the <span class="coral">10-year gold price chart</span>. ₹26,000 per 10g in 2015 → ₹75,000+ in 2025. That's a <span class="gold">~190% return</span>. Then I'd casually drop: "Papa, even your favourite NIFTY50 index fund hasn't beaten gold consistently this decade."</p>
+        <p>While he's processing this financial revelation, I'd show him the <span class="coral">Reliance Jewels Akshaya Tritiya offers</span> — making charges waived, exchange offers, and EMI options. "Papa, it's not spending. It's <span class="gold">strategic asset allocation</span> with wearable utility."</p>
+        <p>Checkmate. The man who said no to an iPhone has never said no to a well-researched investment. 📊💎</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5-Step Plan -->
+<section class="section plan-section">
+  <div class="section-inner">
+    <h2 class="reveal">The 5-Step Dad Convincing Plan</h2>
+    <p class="plan-sub reveal">Tested on Indian dads. Results guaranteed.</p>
+    <div class="plan-list">
+      <div class="plan-step reveal"><div class="step-num">1</div><div><h3>The Casual Gold Chart Drop</h3><p>"Papa, did you see gold crossed ₹75K? Remember when you said it was overpriced at ₹30K?"</p></div></div>
+      <div class="plan-step reveal"><div class="step-num">2</div><div><h3>The ROI Comparison</h3><p>Open Google Sheets. Gold vs FD vs NIFTY. Let the numbers do the talking. Watch his eyes widen.</p></div></div>
+      <div class="plan-step reveal"><div class="step-num">3</div><div><h3>The Akshaya Tritiya Card</h3><p>"Gold bought on Akshaya Tritiya brings prosperity — it's not spending, Papa, it's spiritual investing."</p></div></div>
+      <div class="plan-step reveal"><div class="step-num">4</div><div><h3>The Reliance Jewels Offer</h3><p>"They're giving amazing offers on making charges AND 0% EMI. It's basically a sale on assets."</p></div></div>
+      <div class="plan-step reveal"><div class="step-num">5</div><div><h3>The Final Move</h3><p>"Also Papa, if gold goes up another 50%, this jewellery will be worth more than my laptop." Sold.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Dad Dialogue -->
+<section class="section dialogue-section">
+  <div class="section-inner">
+    <h2 class="reveal">How the Conversation Would Go</h2>
+    <div class="chat reveal">
+      <div class="msg me"><div class="msg-label">Me</div>Papa, did you know gold has given 190% returns in the last decade?</div>
+      <div class="msg dad"><div class="msg-label">Dad</div>Hmm. That's better than my FD. But why are you telling me this?</div>
+      <div class="msg me"><div class="msg-label">Me</div>Because Akshaya Tritiya is coming up and Reliance Jewels has amazing offers right now...</div>
+      <div class="msg dad"><div class="msg-label">Dad</div>Beta, jewellery is not an investment. It has making charges.</div>
+      <div class="msg me"><div class="msg-label">Me</div>Making charges are WAIVED for Akshaya Tritiya! Plus 0% EMI! It's literally free value 📊</div>
+      <div class="msg dad"><div class="msg-label">Dad</div>...show me the offers on their website.</div>
+      <div class="msg me"><div class="msg-label">Me</div>*already has Reliance Jewels tab open* Way ahead of you Papa 😎💎</div>
+      <div class="msg dad"><div class="msg-label">Dad</div>...fine. But we're going to compare gold prices at 3 stores first.</div>
+      <div class="msg me"><div class="msg-label">Me</div>DEAL! 🎉🎉🎉</div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Akshaya Tritiya -->
+<section class="section why-section">
+  <div class="section-inner">
+    <h2 class="reveal">Why Akshaya Tritiya + Reliance Jewels</h2>
+    <div class="why-grid">
+      <div class="why-card reveal"><span class="why-emoji">🪙</span><h3>Auspicious Buying</h3><p>Gold bought on this day is believed to bring everlasting prosperity. Dad can't argue with tradition AND returns.</p></div>
+      <div class="why-card reveal"><span class="why-emoji">💰</span><h3>Making Charges Waived</h3><p>The one thing that stops every Indian dad — "but making charges!" Problem solved.</p></div>
+      <div class="why-card reveal"><span class="why-emoji">📊</span><h3>Gold Beats FDs</h3><p>10-year returns prove it. Gold isn't just jewellery — it's a portfolio hedge Dad can respect.</p></div>
+      <div class="why-card reveal"><span class="why-emoji">🏪</span><h3>Reliance Trust</h3><p>BIS hallmarked, transparent pricing, nationwide presence. Dad trusts the brand.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-emoji">💎📊</div>
+  <h2>When Data Meets Tradition, Dads Say Yes</h2>
+  <p>A son who speaks his engineer-dad's language — returns, offers, and strategic asset allocation. The most interesting trick? Making Dad think buying gold was HIS idea.</p>
+  <div class="cta-tags">
+    <span class="ctag">@reliancejewels</span>
+    <span class="ctag">#SmartAkshayaTritiya</span>
+    <span class="ctag">#RelianceJewels</span>
+    <span class="ctag">#AkshayaTritiya</span>
+    <span class="ctag">#GoldInvestment</span>
+  </div>
+</section>
+
+<footer class="footer">Made with 💎 for the Reliance Jewels Akshaya Tritiya Contest</footer>
+
+<script>
+const r=document.querySelectorAll('.reveal');
+const o=new IntersectionObserver(e=>{e.forEach((el,i)=>{if(el.isIntersecting){setTimeout(()=>el.target.classList.add('visible'),i*80);o.unobserve(el.target);}});},{threshold:.12});
+r.forEach(el=>o.observe(el));
+</script>
+</body>
+</html>
